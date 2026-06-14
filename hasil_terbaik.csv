@@ -1,0 +1,5 @@
+algorithm,threshold,accuracy,precision,recall,f1_score,avg_time_ms
+ahash,20,0.69,0.4124,0.6154,0.4938,0.557
+dhash,20,0.7429,0.4688,0.3462,0.3982,0.421
+whash,20,0.62,0.2874,0.3692,0.3232,6.816
+phash,20,0.7637,0.5676,0.1615,0.2515,0.713
